@@ -1,0 +1,14 @@
+[
+    {
+        "file_path": "text-files\\deep-sea-geometry.txt",
+        "hash": "e0bd0b2d2b62fbccefbb13692f343b6197a4ad284f747a09ffa0e2c348a4ea42"
+    },
+    {
+        "file_path": "text-files\\the-clockwork-garden.txt",
+        "hash": "bdaeca65f65243800e35f978ad6b36056edcb0789c245477b090e2ccb510faa1"
+    },
+    {
+        "file_path": "text-files\\the-great-toaster-debate-1994.txt",
+        "hash": "48167de77292da3f2f7218678c2e36944d605416878aae5db61797516565882a"
+    }
+]
